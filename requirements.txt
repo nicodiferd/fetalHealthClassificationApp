@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+streamlit
+plotly
+seaborn
+
+## Install Main Model dependencies
+
+## List: Random Forest, Decision Tree, AdaBoost, and soft voting classifier
+
